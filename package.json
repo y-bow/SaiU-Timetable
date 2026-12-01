@@ -32,6 +32,8 @@
     "test:change-detector": "node scripts/test-change-detector.mjs",
     "test:clash": "node scripts/test-clash-detector.mjs",
     "test:theme": "node scripts/test-theme.mjs",
-    "test:pwa": "node scripts/test-pwa-contract.mjs"
+    "test:pwa": "node scripts/test-pwa-contract.mjs",
+    "generate:api": "node scripts/generate-api.mjs",
+    "validate:api": "node scripts/validate-api.mjs"
   }
 }

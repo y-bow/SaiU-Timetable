@@ -1,0 +1,673 @@
+{
+  "schools": [
+    {
+      "id": "scds",
+      "name": "SCDS",
+      "programs": [],
+      "years": [
+        {
+          "electives": [],
+          "id": "scds-1",
+          "label": "Year 1",
+          "level": 1,
+          "mandatoryCourses": [
+            "Programming in C",
+            "Programming in C Lab",
+            "Critical Thinking",
+            "Engineering Foundation and Application",
+            "Frontiers of AI",
+            "Applied Mathematics",
+            "ICD",
+            "Engineering Foundation and Application",
+            "Frontiers of AI",
+            "Applied Mathematics",
+            "ICD"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        },
+        {
+          "electives": [
+            {
+              "id": "intelligent-embedded-systems",
+              "label": "Intelligent Embedded Systems",
+              "sections": []
+            },
+            {
+              "id": "emerging-tools-and-applications",
+              "label": "Emerging Tools and Applications",
+              "sections": [
+                {
+                  "id": "arjun",
+                  "label": "Section 1",
+                  "section": 1
+                },
+                {
+                  "id": "sonar",
+                  "label": "Section 2",
+                  "section": 2
+                },
+                {
+                  "id": "aravind",
+                  "label": "Section 3",
+                  "section": 3
+                }
+              ]
+            },
+            {
+              "id": "introduction-to-financial-accounting",
+              "label": "Introduction to Financial Accounting",
+              "sections": []
+            },
+            {
+              "id": "professional-skills-and-career-readiness",
+              "label": "Professional Skills and Career Readiness",
+              "sections": [
+                {
+                  "id": "sec-a",
+                  "label": "Section A",
+                  "section": null
+                },
+                {
+                  "id": "sec-b",
+                  "label": "Section B",
+                  "section": null
+                }
+              ]
+            },
+            {
+              "id": "fundamentals-of-business-organization-and-management",
+              "label": "Fundamentals of Business Organization & Management",
+              "sections": []
+            },
+            {
+              "id": "conflict-in-contemporary-international-relations",
+              "label": "Conflicts in Contemporary International Relations",
+              "sections": []
+            },
+            {
+              "id": "digital-healthcare",
+              "label": "Digital Healthcare",
+              "sections": []
+            }
+          ],
+          "id": "scds-2",
+          "label": "Year 2",
+          "level": 2,
+          "mandatoryCourses": [],
+          "parser": "grid",
+          "rooms": [
+            "AB1-101",
+            "AB1-102",
+            "AB1-103",
+            "AB1-104",
+            "AB1-201",
+            "AB2-101",
+            "AB2-201",
+            "AB2-202",
+            "AB2-203",
+            "AB2-204",
+            "AB2-205",
+            "AB2-206",
+            "AB2-207",
+            "AB2-208",
+            "AB2-209",
+            "AB2-210",
+            "AB2-211"
+          ],
+          "sections": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "electives": [
+            {
+              "id": "quantum-machine-learning",
+              "label": "Quantum Machine Learning",
+              "sections": []
+            },
+            {
+              "id": "cyber-security",
+              "label": "Cybersecurity: Fundamental Concepts and Management",
+              "sections": []
+            },
+            {
+              "id": "computer-networks",
+              "label": "Computer Networks",
+              "sections": []
+            },
+            {
+              "id": "financial-reporting-and-analysis",
+              "label": "Financial Reporting and Analysis",
+              "sections": []
+            },
+            {
+              "id": "organizational-psychology",
+              "label": "Organizational Psychology",
+              "sections": []
+            },
+            {
+              "id": "computer-organization-and-architecture",
+              "label": "Computer Organization and Architecture",
+              "sections": []
+            },
+            {
+              "id": "human-ai-interaction",
+              "label": "Human AI Interaction",
+              "sections": []
+            },
+            {
+              "id": "introduction-to-financial-accounting",
+              "label": "Introduction to Financial Accounting",
+              "sections": []
+            },
+            {
+              "id": "critical-thinking",
+              "label": "Critical Thinking",
+              "sections": []
+            },
+            {
+              "id": "forensic-psychology",
+              "label": "Forensic Psychology",
+              "sections": []
+            },
+            {
+              "id": "community-psychology",
+              "label": "Community Psychology",
+              "sections": []
+            },
+            {
+              "id": "fundamentals-of-business-organization-and-management",
+              "label": "Fundamentals of Business Organization & Management",
+              "sections": []
+            },
+            {
+              "id": "principles-in-financial-management",
+              "label": "Principles of Financial Management",
+              "sections": []
+            },
+            {
+              "id": "introduction-to-bfsi-financial-technology",
+              "label": "Introduction to BFSI & Financial Technology",
+              "sections": []
+            },
+            {
+              "id": "conflict-in-contemporary-international-relations",
+              "label": "Conflicts in Contemporary International Relations",
+              "sections": []
+            },
+            {
+              "id": "indian-constitution-and-democracy",
+              "label": "Indian Constitution & Democracy",
+              "sections": []
+            }
+          ],
+          "id": "scds-3",
+          "label": "Year 3",
+          "level": 3,
+          "mandatoryCourses": [
+            "Deep Learning",
+            "Theory of Computation"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        },
+        {
+          "electives": [
+            {
+              "id": "cyber-laws",
+              "label": "Cyber Laws",
+              "sections": []
+            },
+            {
+              "id": "tinyml",
+              "label": "TinyML",
+              "sections": []
+            },
+            {
+              "id": "introduction-to-financial-accounting",
+              "label": "Introduction to Financial Accounting",
+              "sections": []
+            },
+            {
+              "id": "software-engineering",
+              "label": "Software Engineering",
+              "sections": []
+            },
+            {
+              "id": "agentic-ai",
+              "label": "Agentic AI",
+              "sections": []
+            }
+          ],
+          "id": "scds-4",
+          "label": "Year 4",
+          "level": 4,
+          "mandatoryCourses": [
+            "Advance Programming"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "soai",
+      "name": "SOAI",
+      "programs": [],
+      "years": [
+        {
+          "electives": [],
+          "id": "soai-1",
+          "label": "Year 1",
+          "level": 1,
+          "mandatoryCourses": [
+            "Tracking of Critical Thinking",
+            "Frontiers of AI",
+            "Indian Constitution and Democracy (ICD)",
+            "Indian Constitution and Democracy",
+            "Critical Thinking",
+            "Programming in C Lab",
+            "Calculus and Linear Algebra"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        },
+        {
+          "electives": [
+            {
+              "id": "intelligent-embedded-systems",
+              "label": "Intelligent Embedded Systems",
+              "sections": []
+            },
+            {
+              "id": "introduction-to-bfsi-financial-technology",
+              "label": "Introduction to BFSI & Financial Technology",
+              "sections": []
+            },
+            {
+              "id": "digital-healthcare",
+              "label": "Digital Healthcare",
+              "sections": []
+            },
+            {
+              "id": "linear-algebra-soai",
+              "label": "Linear Algebra (SOAI)",
+              "sections": []
+            }
+          ],
+          "id": "soai-2",
+          "label": "Year 2",
+          "level": 2,
+          "mandatoryCourses": [
+            "Differential Equations",
+            "Frontiers of Machine Learning",
+            "Discrete Mathematics",
+            "Image Processing",
+            "Human AI Interaction"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "sob",
+      "name": "SOB",
+      "programs": [
+        {
+          "id": "bba",
+          "name": "bba",
+          "years": [
+            {
+              "electives": [],
+              "id": "sob-bba-year1",
+              "label": "Year 1",
+              "level": 1,
+              "mandatoryCourses": [
+                "Fundamentals of Business",
+                "Financial Management",
+                "Business Mathematics and Stats",
+                "Critical Thinking",
+                "ICD",
+                "Frontiers of AI"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            },
+            {
+              "electives": [
+                {
+                  "id": "forensic-psychology",
+                  "label": "Forensic Psychology",
+                  "sections": []
+                },
+                {
+                  "id": "foundation-of-data-engineering",
+                  "label": "Foundation of Data Engineering",
+                  "sections": []
+                },
+                {
+                  "id": "introduction-to-bfsi-financial-technology",
+                  "label": "Introduction to BFSI & Financial Technology",
+                  "sections": []
+                }
+              ],
+              "id": "sob-bba-year2",
+              "label": "Year 2",
+              "level": 2,
+              "mandatoryCourses": [
+                "Corporate and Business Law",
+                "Operations Research",
+                "Human Resource Management",
+                "Principles of Financial Management"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "id": "bcom",
+          "name": "bcom",
+          "years": [
+            {
+              "electives": [],
+              "id": "sob-bcom-year1",
+              "label": "Year 1",
+              "level": 1,
+              "mandatoryCourses": [
+                "Fundamentals of Business",
+                "Financial Management",
+                "Business Mathematics and Stats",
+                "Critical Thinking",
+                "ICD",
+                "Frontiers of AI"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            },
+            {
+              "electives": [
+                {
+                  "id": "forensic-psychology",
+                  "label": "Forensic Psychology",
+                  "sections": []
+                },
+                {
+                  "id": "foundation-of-data-engineering",
+                  "label": "Foundation of Data Engineering",
+                  "sections": []
+                },
+                {
+                  "id": "introduction-to-bfsi-financial-technology",
+                  "label": "Introduction to BFSI & Financial Technology",
+                  "sections": []
+                }
+              ],
+              "id": "sob-bcom-year2",
+              "label": "Year 2",
+              "level": 2,
+              "mandatoryCourses": [
+                "Corporate and Business Law",
+                "Human Resource Management",
+                "Principles of Financial Management",
+                "Financial Reporting and Analysis"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "years": []
+    },
+    {
+      "id": "sot",
+      "name": "SOT",
+      "programs": [
+        {
+          "id": "biotechnology",
+          "name": "biotechnology",
+          "years": [
+            {
+              "electives": [],
+              "id": "sot-bio-1",
+              "label": "Year 1",
+              "level": 1,
+              "mandatoryCourses": [
+                "Chemistry",
+                "General Mathematics",
+                "Fundamentals of Biotechnology",
+                "Critical Thinking",
+                "Indian Constitution & Democracy",
+                "Frontiers of AI"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            },
+            {
+              "electives": [],
+              "id": "sot-bio-2",
+              "label": "Year 2",
+              "level": 2,
+              "mandatoryCourses": [
+                "Basic Chemical Engineering",
+                "Chemical Engineering",
+                "Environmental Biotechnology",
+                "Microbiology",
+                "Frontiers of AI",
+                "Operations Research"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "years": []
+    },
+    {
+      "id": "sol",
+      "name": "SOL",
+      "programs": [],
+      "years": [
+        {
+          "electives": [],
+          "id": "sol-1",
+          "label": "Year 1",
+          "level": 1,
+          "mandatoryCourses": [
+            "Introduction to Psychology",
+            "Political Science 1",
+            "Economics - 1",
+            "Law of Torts",
+            "Legal Methods",
+            "English - 1"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        },
+        {
+          "electives": [],
+          "id": "sol-2",
+          "label": "Year 2",
+          "level": 2,
+          "mandatoryCourses": [
+            "Community Psychology",
+            "Constitutional Law-1",
+            "Law of Contracts 2",
+            "Family Law 1",
+            "Economics 3 / Modern Indian Economy",
+            "Political Science 3"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        },
+        {
+          "electives": [],
+          "id": "sol-3",
+          "label": "Year 3",
+          "level": 3,
+          "mandatoryCourses": [
+            "Human Rights and Duties",
+            "Constitutional Law-2",
+            "Company Law",
+            "Property Law",
+            "Law of Evidence",
+            "Environmental Law"
+          ],
+          "parser": "grid",
+          "rooms": [],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "sas",
+      "name": "SAS",
+      "programs": [
+        {
+          "id": "neuroscience",
+          "name": "neuroscience",
+          "years": [
+            {
+              "electives": [
+                {
+                  "id": "cell-physiology",
+                  "label": "Cell Physiology",
+                  "sections": []
+                },
+                {
+                  "id": "chemistry",
+                  "label": "Chemistry",
+                  "sections": []
+                },
+                {
+                  "id": "thinking-through-indian-traditions",
+                  "label": "Thinking through Indian Traditions",
+                  "sections": []
+                }
+              ],
+              "id": "sas-neuro-3",
+              "label": "Year 3",
+              "level": 3,
+              "mandatoryCourses": [
+                "Biostatistics",
+                "Clinical Neuroscience",
+                "Molecular Neuroscience",
+                "Analytical Methods",
+                "Psychiatry & Mood disorders"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "id": "psychology",
+          "name": "psychology",
+          "years": [
+            {
+              "electives": [],
+              "id": "sas-psych-2",
+              "label": "Year 2",
+              "level": 2,
+              "mandatoryCourses": [
+                "Psychopathology",
+                "Community Psychology",
+                "Psychology Behind Social Media",
+                "Introduction to Cognitive Neuroscience",
+                "Research Methodology"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            },
+            {
+              "electives": [
+                {
+                  "id": "forensic-psychology",
+                  "label": "Forensic Psychology",
+                  "sections": []
+                },
+                {
+                  "id": "organizational-psychology",
+                  "label": "Organizational Psychology",
+                  "sections": []
+                },
+                {
+                  "id": "counselling-psychology",
+                  "label": "Counselling Psychology",
+                  "sections": []
+                },
+                {
+                  "id": "psychopathology-ii",
+                  "label": "Psychopathology II",
+                  "sections": []
+                },
+                {
+                  "id": "community-psychology",
+                  "label": "Community Psychology",
+                  "sections": []
+                }
+              ],
+              "id": "sas-psych-3",
+              "label": "Year 3",
+              "level": 3,
+              "mandatoryCourses": [],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "id": "biological-sciences",
+          "name": "biological-sciences",
+          "years": [
+            {
+              "electives": [],
+              "id": "sas-biosci-2",
+              "label": "Year 2",
+              "level": 2,
+              "mandatoryCourses": [
+                "Microbiology",
+                "Environmental Biotechnology",
+                "Foundation to Biological Systems",
+                "Community Psychology",
+                "Psychopathology"
+              ],
+              "parser": "grid",
+              "rooms": [],
+              "sections": []
+            }
+          ]
+        }
+      ],
+      "years": []
+    }
+  ],
+  "source": "Google Sheets",
+  "version": 1
+}

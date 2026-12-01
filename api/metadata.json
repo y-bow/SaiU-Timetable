@@ -1,0 +1,27 @@
+{
+  "check_schedule": "*/15 * * * *",
+  "data_signature": "sha256:5b4b824e3592052acf87cf2f1c9d628ae1c03a72aff2ee6c48064623775e1781",
+  "elective_classes": 226,
+  "endpoint_base": "https://y-bow.github.io/SaiU-Timetable/api/",
+  "endpoints": [
+    "https://y-bow.github.io/SaiU-Timetable/api/data.json",
+    "https://y-bow.github.io/SaiU-Timetable/api/sections.json",
+    "https://y-bow.github.io/SaiU-Timetable/api/rooms.json",
+    "https://y-bow.github.io/SaiU-Timetable/api/teachers.json",
+    "https://y-bow.github.io/SaiU-Timetable/api/courses.json",
+    "https://y-bow.github.io/SaiU-Timetable/api/metadata.json"
+  ],
+  "generator": {
+    "labParser": "js/data/lab-parser.js",
+    "parser": "js/data/parser.js",
+    "teacherIndex": "js/data/teacher-index.js"
+  },
+  "lab_classes": 44,
+  "last_updated": "2026-12-01T01:48:08.889Z",
+  "source": "Google Sheets",
+  "total_classes": 678,
+  "total_courses": 91,
+  "total_rooms": 44,
+  "total_teachers": 57,
+  "version": 1
+}

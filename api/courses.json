@@ -1,0 +1,1523 @@
+{
+  "courses": [
+    {
+      "configIds": [],
+      "display": "Advance Programming",
+      "id": "advance-programming",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [
+        "agentic-ai"
+      ],
+      "display": "Agentic AI",
+      "id": "agentic-ai",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Analytical Methods",
+      "id": "analytical-methods",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Applied Mathematics",
+      "id": "applied-mathematics",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Basic Chemical Engineering",
+      "id": "basic-chemical-engineering",
+      "schoolIds": [
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Biostatistics",
+      "id": "biostatistics",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Business Mathematics and Stats",
+      "id": "business-mathematics-and-stats",
+      "schoolIds": [
+        "sob"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "sob-bba-year1",
+        "sob-bcom-year1"
+      ]
+    },
+    {
+      "configIds": [
+        "cell-physiology"
+      ],
+      "display": "Cell Physiology",
+      "id": "cell-physiology",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Chemical Engineering",
+      "id": "chemical-engineering",
+      "schoolIds": [
+        "sot"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [
+        "chemistry"
+      ],
+      "display": "Chemistry",
+      "id": "chemistry",
+      "schoolIds": [
+        "sas",
+        "sot"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3",
+        "sot-bio-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Clinical Neuroscience",
+      "id": "clinical-neuroscience",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [
+        "community-psychology"
+      ],
+      "display": "Community Psychology",
+      "id": "community-psychology",
+      "schoolIds": [
+        "sas",
+        "scds",
+        "sol"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-biosci-2",
+        "sas-psych-2",
+        "sas-psych-3",
+        "scds-3",
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Company Law",
+      "id": "company-law",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [
+        "computer-networks"
+      ],
+      "display": "Computer Networks",
+      "id": "computer-networks",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [
+        "computer-organization-and-architecture"
+      ],
+      "display": "Computer Organization and Architecture",
+      "id": "computer-organization-and-architecture",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [
+        "conflict-in-contemporary-international-relations"
+      ],
+      "display": "Conflicts in Contemporary International Relations",
+      "id": "conflict-in-contemporary-international-relations",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Constitutional Law-1",
+      "id": "constitutional-law-1",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Constitutional Law-2",
+      "id": "constitutional-law-2",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Corporate and Business Law",
+      "id": "corporate-and-business-law",
+      "schoolIds": [
+        "sob"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [
+        "counselling-psychology"
+      ],
+      "display": "Counselling Psychology",
+      "id": "counselling-psychology",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-3"
+      ]
+    },
+    {
+      "configIds": [
+        "critical-thinking"
+      ],
+      "display": "Critical Thinking",
+      "id": "critical-thinking",
+      "schoolIds": [
+        "scds",
+        "soai",
+        "sob",
+        "sot"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1",
+        "scds-3",
+        "soai-1",
+        "sob-bba-year1",
+        "sob-bcom-year1",
+        "sot-bio-1"
+      ]
+    },
+    {
+      "configIds": [
+        "cyber-laws"
+      ],
+      "display": "Cyber Laws",
+      "id": "cyber-laws",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [
+        "cyber-security"
+      ],
+      "display": "Cybersecurity: Fundamental Concepts and Management",
+      "id": "cyber-security",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Deep Learning",
+      "id": "deep-learning",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Design and analysis of algorithms",
+      "id": "design-and-analysis-of-algorithms",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [
+        "daa-lab"
+      ],
+      "display": "Design and Analysis of Algorithms Lab",
+      "id": "design-and-analysis-of-algorithms-lab",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "lab",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Differential Equations",
+      "id": "differential-equations",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [
+        "digital-healthcare"
+      ],
+      "display": "Digital Healthcare",
+      "id": "digital-healthcare",
+      "schoolIds": [
+        "scds",
+        "soai"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Discrete Mathematics",
+      "id": "discrete-mathematics",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Economics - 1",
+      "id": "economics-1",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Economics 3 / Modern Indian Economy",
+      "id": "economics-3-modern-indian-economy",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [
+        "emerging-tools-and-applications"
+      ],
+      "display": "Emerging Tools and Applications",
+      "id": "emerging-tools-and-applications",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [
+        "emerging-tools-lab"
+      ],
+      "display": "Emerging Tools and Applications Lab",
+      "id": "emerging-tools-lab",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "lab",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Engineering Foundation and Application",
+      "id": "engineering-foundation-and-application",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1"
+      ]
+    },
+    {
+      "configIds": [
+        "cs128-lab"
+      ],
+      "display": "Engineering Foundations and Application Lab",
+      "id": "engineering-foundations-and-application-lab",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "lab",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "English - 1",
+      "id": "english-1",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Environmental Biotechnology",
+      "id": "environmental-biotechnology",
+      "schoolIds": [
+        "sas",
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-biosci-2",
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Environmental Law",
+      "id": "environmental-law",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Family Law 1",
+      "id": "family-law-1",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Financial Management",
+      "id": "financial-management",
+      "schoolIds": [
+        "sob"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "sob-bba-year1",
+        "sob-bcom-year1"
+      ]
+    },
+    {
+      "configIds": [
+        "financial-reporting-and-analysis"
+      ],
+      "display": "Financial Reporting and Analysis",
+      "id": "financial-reporting-and-analysis",
+      "schoolIds": [
+        "scds",
+        "sob"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [
+        "forensic-psychology"
+      ],
+      "display": "Forensic Psychology",
+      "id": "forensic-psychology",
+      "schoolIds": [
+        "sas",
+        "scds",
+        "sob"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-3",
+        "scds-3",
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [
+        "foundation-of-data-engineering"
+      ],
+      "display": "Foundation of Data Engineering",
+      "id": "foundation-of-data-engineering",
+      "schoolIds": [
+        "scds",
+        "sob"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Foundation to Biological Systems",
+      "id": "foundation-to-biological-systems",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-biosci-2"
+      ]
+    },
+    {
+      "configIds": [
+        "fde-lab"
+      ],
+      "display": "Foundations of Data Engineering Lab",
+      "id": "foundations-of-data-engineering-lab",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "lab",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Frontiers of AI",
+      "id": "frontiers-of-ai",
+      "schoolIds": [
+        "scds",
+        "soai",
+        "sob",
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1",
+        "soai-1",
+        "sob-bba-year1",
+        "sob-bcom-year1",
+        "sot-bio-1",
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Frontiers of Machine Learning",
+      "id": "frontiers-of-machine-learning",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Fundamentals of Biotechnology",
+      "id": "fundamentals-of-biotechnology",
+      "schoolIds": [
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sot-bio-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Fundamentals of Business",
+      "id": "fundamentals-of-business",
+      "schoolIds": [
+        "sob"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "sob-bba-year1",
+        "sob-bcom-year1"
+      ]
+    },
+    {
+      "configIds": [
+        "fundamentals-of-business-organization-and-management"
+      ],
+      "display": "Fundamentals of Business Organization & Management",
+      "id": "fundamentals-of-business-organization-and-management",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "General Mathematics",
+      "id": "general-mathematics",
+      "schoolIds": [
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sot-bio-1"
+      ]
+    },
+    {
+      "configIds": [
+        "human-ai-interaction"
+      ],
+      "display": "Human AI Interaction",
+      "id": "human-ai-interaction",
+      "schoolIds": [
+        "scds",
+        "soai"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3",
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Human Resource Management",
+      "id": "human-resource-management",
+      "schoolIds": [
+        "sob"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Human Rights and Duties",
+      "id": "human-rights-and-duties",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Image Processing",
+      "id": "image-processing",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [
+        "indian-constitution-and-democracy"
+      ],
+      "display": "Indian Constitution & Democracy",
+      "id": "indian-constitution-and-democracy",
+      "schoolIds": [
+        "scds",
+        "soai",
+        "sob",
+        "sot"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1",
+        "scds-3",
+        "soai-1",
+        "sob-bba-year1",
+        "sob-bcom-year1",
+        "sot-bio-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Indian Constitution and Democracy (ICD)",
+      "id": "indian-constitution-and-democracy-icd",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "soai-1"
+      ]
+    },
+    {
+      "configIds": [
+        "intelligent-embedded-systems"
+      ],
+      "display": "Intelligent Embedded Systems",
+      "id": "intelligent-embedded-systems",
+      "schoolIds": [
+        "scds",
+        "soai"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [
+        "introduction-to-bfsi-financial-technology"
+      ],
+      "display": "Introduction to BFSI & Financial Technology",
+      "id": "introduction-to-bfsi-financial-technology",
+      "schoolIds": [
+        "scds",
+        "soai",
+        "sob"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3",
+        "soai-2",
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Introduction to Cognitive Neuroscience",
+      "id": "introduction-to-cognitive-neuroscience",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-2"
+      ]
+    },
+    {
+      "configIds": [
+        "introduction-to-financial-accounting"
+      ],
+      "display": "Introduction to Financial Accounting",
+      "id": "introduction-to-financial-accounting",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2",
+        "scds-3",
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Introduction to Psychology",
+      "id": "introduction-to-psychology",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Law of Contracts 2",
+      "id": "law-of-contracts-2",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Law of Evidence",
+      "id": "law-of-evidence",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Law of Torts",
+      "id": "law-of-torts",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Legal Methods",
+      "id": "legal-methods",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Linear Algebra",
+      "id": "linear-algebra",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [
+        "linear-algebra-soai"
+      ],
+      "display": "Linear Algebra (SOAI)",
+      "id": "linear-algebra-soai",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "soai-1",
+        "soai-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Microbiology",
+      "id": "microbiology",
+      "schoolIds": [
+        "sas",
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-biosci-2",
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Molecular Neuroscience",
+      "id": "molecular-neuroscience",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Operations Research",
+      "id": "operations-research",
+      "schoolIds": [
+        "sob",
+        "sot"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sob-bba-year2",
+        "sot-bio-2"
+      ]
+    },
+    {
+      "configIds": [
+        "organizational-psychology"
+      ],
+      "display": "Organizational Psychology",
+      "id": "organizational-psychology",
+      "schoolIds": [
+        "sas",
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-3",
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Political Science 1",
+      "id": "political-science-1",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Political Science 3",
+      "id": "political-science-3",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-2"
+      ]
+    },
+    {
+      "configIds": [
+        "principles-in-financial-management"
+      ],
+      "display": "Principles of Financial Management",
+      "id": "principles-in-financial-management",
+      "schoolIds": [
+        "scds",
+        "sob"
+      ],
+      "types": [
+        "elective",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3",
+        "sob-bba-year2",
+        "sob-bcom-year2"
+      ]
+    },
+    {
+      "configIds": [
+        "professional-skills-and-career-readiness"
+      ],
+      "display": "Professional Skills and Career Readiness",
+      "id": "professional-skills-and-career-readiness",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Programming in C",
+      "id": "programming-in-c",
+      "schoolIds": [
+        "scds",
+        "soai"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1",
+        "soai-1"
+      ]
+    },
+    {
+      "configIds": [
+        "cs121-lab",
+        "cs121-lab-soai"
+      ],
+      "display": "Programming in C Lab",
+      "id": "programming-in-c-lab",
+      "schoolIds": [
+        "scds",
+        "soai"
+      ],
+      "types": [
+        "lab",
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-1",
+        "soai-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Property Law",
+      "id": "property-law",
+      "schoolIds": [
+        "sol"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sol-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Psychiatry & Mood disorders",
+      "id": "psychiatry-and-mood-disorders",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Psychology Behind Social Media",
+      "id": "psychology-behind-social-media",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-2"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Psychopathology",
+      "id": "psychopathology",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-biosci-2",
+        "sas-psych-2"
+      ]
+    },
+    {
+      "configIds": [
+        "psychopathology-ii"
+      ],
+      "display": "Psychopathology II",
+      "id": "psychopathology-ii",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-psych-3"
+      ]
+    },
+    {
+      "configIds": [
+        "quantum-machine-learning"
+      ],
+      "display": "Quantum Machine Learning",
+      "id": "quantum-machine-learning",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Research Methodology",
+      "id": "research-methodology",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "sas-psych-2"
+      ]
+    },
+    {
+      "configIds": [
+        "software-engineering"
+      ],
+      "display": "Software Engineering",
+      "id": "software-engineering",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Theory of Computation",
+      "id": "theory-of-computation",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "mandatory",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-3"
+      ]
+    },
+    {
+      "configIds": [
+        "thinking-through-indian-traditions"
+      ],
+      "display": "Thinking through Indian Traditions",
+      "id": "thinking-through-indian-traditions",
+      "schoolIds": [
+        "sas"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "sas-neuro-3"
+      ]
+    },
+    {
+      "configIds": [
+        "tinyml"
+      ],
+      "display": "TinyML",
+      "id": "tinyml",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "elective",
+        "observed"
+      ],
+      "yearIds": [
+        "scds-4"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Tracking of Critical Thinking",
+      "id": "tracking-of-critical-thinking",
+      "schoolIds": [
+        "soai"
+      ],
+      "types": [
+        "mandatory"
+      ],
+      "yearIds": [
+        "soai-1"
+      ]
+    },
+    {
+      "configIds": [],
+      "display": "Web Technology",
+      "id": "web-technology",
+      "schoolIds": [
+        "scds"
+      ],
+      "types": [
+        "observed"
+      ],
+      "yearIds": [
+        "scds-2"
+      ]
+    }
+  ],
+  "source": "Google Sheets",
+  "totalCourses": 91,
+  "version": 1
+}

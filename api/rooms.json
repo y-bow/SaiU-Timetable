@@ -1,0 +1,5866 @@
+{
+  "occupancy": [
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB1 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB1 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB1 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB1 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB1 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB1 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB1 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB1 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB1 - 101",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB1 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB1 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB1 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB1 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB1 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB1 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB1 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB1 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB1 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB1 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB1 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB1 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB1 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB1 - 101",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB1 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB1 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB1 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB1 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB1 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB1 - 101",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB1 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB1 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB1 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB1 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB1 - 102",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB1 - 102",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB1 - 102",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB1 - 102",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB1 - 102",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB1 - 102",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB1 - 102",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB1 - 102",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB1 - 102",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB1 - 102",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB1 - 102",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB1 - 102",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB1 - 102",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB1 - 102",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB1 - 102",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB1 - 102",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB1 - 102",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB1 - 102",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB1 - 102",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB1 - 102",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB1 - 102",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB1 - 102",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB1 - 102",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB1 - 103",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB1 - 103",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB1 - 103",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB1 - 103",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB1 - 103",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB1 - 103",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB1 - 103",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB1 - 103",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB1 - 103",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB1 - 103",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB1 - 103",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB1 - 103",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB1 - 103",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB1 - 103",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB1 - 103",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB1 - 103",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB1 - 103",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB1 - 103",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB1 - 103",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB1 - 103",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB1 - 103",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB1 - 103",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB1 - 103",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB1 - 103",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB1 - 103",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB1 - 103",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB1 - 103",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB1 - 103",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB1 - 103",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB1 - 103",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB1 - 103",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB1 - 103",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB1 - 103",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB1 - 103",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB1 - 103",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB1 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB1 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB1 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB1 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB1 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB1 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB1 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB1 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB1 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB1 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB1 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB1 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB1 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB1 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB1 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB1 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB1 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB1 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB1 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB1 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB1 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB1 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB1 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB1 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB1 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB1 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB1 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB1 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB1 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB1 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB1 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB1 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB1 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB1 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB1 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB1 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 101",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 101",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 101",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 101",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 101",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 101",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 101",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 101",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 101",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB2 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 201",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 201",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 201",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 201",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB2 - 201",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 201",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 201",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 201",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 202",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 202",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 202",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 202",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 202",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 202",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 202",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 202",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 202",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 202",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 202",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 202",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 202",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 202",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 202",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 202",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 202",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 202",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 202",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 202",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 202",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 202",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 202",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 202",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 202",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 202",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 202",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 202",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 202",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 202",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB2 - 202",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 202",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 203",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 203",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 203",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 203",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 203",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 203",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 203",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 203",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 203",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 203",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 203",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 203",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 203",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 203",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 203",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 203",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 203",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 203",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 203",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 203",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 203",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 203",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 203",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 203",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 203",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 203",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 203",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 203",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 203",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 203",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 203",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 203",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 204",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 204",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 204",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 204",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 204",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 204",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 204",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 204",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 204",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 204",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 204",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 204",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 204",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 204",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 204",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 204",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 204",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB2 - 204",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 204",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 204",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 204",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 204",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 204",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 204",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 204",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 204",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 204",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 204",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 204",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 204",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 204",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 204",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 204",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 204",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 204",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 204",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 205",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 205",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 205",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 205",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 205",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 205",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 205",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 205",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 205",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 205",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 205",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 205",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 205",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 205",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 205",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 205",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 205",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 205",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 205",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 205",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 205",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 205",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 205",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 205",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 205",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 205",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 205",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 205",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB2 - 205",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 205",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 205",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB2 - 205",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 206",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 206",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 206",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 206",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 206",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 206",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 206",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 206",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 206",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 206",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 206",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 206",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 206",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 206",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 206",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 206",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 206",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB2 - 206",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 206",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 206",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 206",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 206",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 206",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 206",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 206",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 206",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 206",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 206",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 206",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 206",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 206",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 206",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 206",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB2 - 206",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 206",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 206",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 206",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB2 - 206",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 207",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 207",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 207",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 207",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 207",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 207",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 207",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 207",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 207",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 207",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 207",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 207",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 207",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 207",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 207",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 207",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 207",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 207",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 207",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 207",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 207",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 207",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 207",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 207",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 207",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 207",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 207",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 207",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 207",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 207",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB2 - 207",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 209",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 209",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 209",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 209",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 209",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 209",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 209",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "16:55",
+      "room": "AB2 - 209",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 209",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 209",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 209",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:10",
+      "room": "AB2 - 209",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 209",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 209",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 209",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 209",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 209",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 209",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 209",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 209",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 209",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 209",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 209",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - 209",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 209",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 209",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 209",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 209",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 209",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 209",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 209",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 209",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 209",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 209",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "AB2 - 209",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 209",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 209",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 209",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "AB2 - 210",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "AB2 - 210",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "AB2 - 210",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:10",
+      "room": "AB2 - 210",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "13:55",
+      "room": "AB2 - 210",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "14:55",
+      "room": "AB2 - 210",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "15:55",
+      "room": "AB2 - 210",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - 210",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 210",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 210",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 210",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - 210",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 210",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "16:55",
+      "room": "AB2 - 210",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - 210",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - 210",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "12:10",
+      "room": "AB2 - 210",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "AB2 - 210",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:55",
+      "room": "AB2 - 210",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "AB2 - 210",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 210",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "16:55",
+      "room": "AB2 - 210",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - 210",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - 210",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:10",
+      "room": "AB2 - 210",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - 210",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - 210",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "15:55",
+      "room": "AB2 - 210",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "16:55",
+      "room": "AB2 - 210",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "10:10",
+      "room": "AB2 - 210",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - 210",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "AB2 - 210",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - 210",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - 210",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - 210",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "16:55",
+      "room": "AB2 - 210",
+      "startTime": "16:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - 211",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - 211",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "13:55",
+      "room": "AB2 - 211",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "15:55",
+      "room": "AB2 - 211",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "AB2 - 211",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - Biotech Lab",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - Biotech Lab",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "10:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:55",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "14:55",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "15:55",
+      "room": "AB2 - Faculty Conference Room",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "11:10",
+      "room": "AB2 - Lab",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "10:10",
+      "room": "AB2 - LAB",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "11:10",
+      "room": "AB2 - LAB",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "AB2 - Meeting Hall",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "14:55",
+      "room": "AB2 - Meeting Room",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "AB2 - Meeting Room - 1",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "12:10",
+      "room": "AB2 - Meeting Room (Near Reception)",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 - Meeting Room (Near Reception)",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "14:55",
+      "room": "AB2 - Meeting Room (Near Reception)",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Tuesday",
+      "endTime": "13:55",
+      "room": "AB2 Meeting Room",
+      "startTime": "13:00"
+    },
+    {
+      "day": "Friday",
+      "endTime": "11:10",
+      "room": "Biotech Lab",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "Biotech Lab",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "Biotech Lab",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "12:10",
+      "room": "Biotech Lab",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Wednesday",
+      "endTime": "13:10",
+      "room": "Biotech Lab",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "10:10",
+      "room": "Faculty Conference Room",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Friday",
+      "endTime": "12:10",
+      "room": "Faculty Conference Room",
+      "startTime": "11:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "10:10",
+      "room": "Faculty Conference Room",
+      "startTime": "09:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "11:10",
+      "room": "Faculty Conference Room",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "13:10",
+      "room": "Faculty Conference Room",
+      "startTime": "12:15"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "14:55",
+      "room": "Faculty Conference Room",
+      "startTime": "14:00"
+    },
+    {
+      "day": "Thursday",
+      "endTime": "15:55",
+      "room": "Faculty Conference Room",
+      "startTime": "15:00"
+    },
+    {
+      "day": "Monday",
+      "endTime": "11:10",
+      "room": "Lab",
+      "startTime": "10:15"
+    },
+    {
+      "day": "Monday",
+      "endTime": "12:10",
+      "room": "Lab",
+      "startTime": "11:15"
+    }
+  ],
+  "roomCount": 44,
+  "rooms": [
+    {
+      "configured": false,
+      "name": "AB1 - 101",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB1 - 102",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB1 - 103",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB1 - 201",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": true,
+      "name": "AB1-101",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB1-102",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB1-103",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB1-104",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB1-201",
+      "occupancy": []
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 101",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 201",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 202",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 203",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 204",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 205",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 206",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 207",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 209",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 210",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Friday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "16:55",
+          "startTime": "16:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - 211",
+      "occupancy": [
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Monday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Biotech Lab",
+      "occupancy": [
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Faculty Conference Room",
+      "occupancy": [
+        {
+          "day": "Monday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Lab",
+      "occupancy": [
+        {
+          "day": "Wednesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - LAB",
+      "occupancy": [
+        {
+          "day": "Tuesday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Meeting Hall",
+      "occupancy": [
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Meeting Room",
+      "occupancy": [
+        {
+          "day": "Monday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Meeting Room - 1",
+      "occupancy": [
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 - Meeting Room (Near Reception)",
+      "occupancy": [
+        {
+          "day": "Tuesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        },
+        {
+          "day": "Tuesday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "AB2 Meeting Room",
+      "occupancy": [
+        {
+          "day": "Tuesday",
+          "endTime": "13:55",
+          "startTime": "13:00"
+        }
+      ]
+    },
+    {
+      "configured": true,
+      "name": "AB2-101",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-201",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-202",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-203",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-204",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-205",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-206",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-207",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-208",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-209",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-210",
+      "occupancy": []
+    },
+    {
+      "configured": true,
+      "name": "AB2-211",
+      "occupancy": []
+    },
+    {
+      "configured": false,
+      "name": "Biotech Lab",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Wednesday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "Faculty Conference Room",
+      "occupancy": [
+        {
+          "day": "Friday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Friday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "10:10",
+          "startTime": "09:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "13:10",
+          "startTime": "12:15"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "14:55",
+          "startTime": "14:00"
+        },
+        {
+          "day": "Thursday",
+          "endTime": "15:55",
+          "startTime": "15:00"
+        }
+      ]
+    },
+    {
+      "configured": false,
+      "name": "Lab",
+      "occupancy": [
+        {
+          "day": "Monday",
+          "endTime": "11:10",
+          "startTime": "10:15"
+        },
+        {
+          "day": "Monday",
+          "endTime": "12:10",
+          "startTime": "11:15"
+        }
+      ]
+    }
+  ],
+  "source": "Google Sheets",
+  "version": 1
+}

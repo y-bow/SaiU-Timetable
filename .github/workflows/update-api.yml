@@ -1,0 +1,56 @@
+name: Update static API
+
+on:
+  schedule:
+    # Every 15 minutes. GitHub's scheduler is best-effort and may be delayed
+    # during peak periods; clients must treat metadata.last_updated as the
+    # authoritative snapshot time.
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: saiu-static-api
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Refresh api/*.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate API snapshot
+        run: node scripts/generate-api.mjs
+
+      - name: Validate generated JSON
+        run: node scripts/validate-api.mjs
+
+      - name: Commit only when data changed
+        run: |
+          if git diff --quiet -- api; then
+            echo "No API data changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api
+          git commit -m "chore(api): update timetable data"
+
+          # Another scheduled/dispatch run may have committed while this one
+          # was generating. Rebase onto the latest main before pushing.
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
